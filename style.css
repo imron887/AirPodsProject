@@ -333,3 +333,33 @@ body {
 }
 
 
+.nav_container {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;         
+    padding: 10px 20px;         
+}
+
+.nav_texts {
+    display: flex;
+    gap: 30px;
+    align-items: center;          
+}
+
+.nav_logo_nav {
+    width: 100px;
+    height: auto;                
+    display: block;
+}
+
+.nav_title {
+    color: white;
+    margin: 0;                   
+    font-size: 18px;
+}
+
+.nav_logos {
+    display: flex;                
+    gap: 15px;
+    align-items: center;
+}
